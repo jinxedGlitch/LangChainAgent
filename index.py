@@ -7,6 +7,7 @@ from src.config.requests import aiRequest
 server = FastAPI()
 ## TODO: Response format wiadomości
 ## TODO: Autoryzacja za pomocą tokena JWT
+## TODO: Zrozumieć jak działają __init__ i zarządzanie paczkami w pythonie.
 @server.post("/ai")
 def ai(req: aiRequest, res: Response):
     result = app.run(aiRequest)
